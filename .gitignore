@@ -1,0 +1,58 @@
+# Unreal Engine
+Binaries/
+Intermediate/
+Saved/
+.vs/
+.vscode/
+*.VC.db
+*.sln
+DerivedDataCache/
+
+# Visual Studio
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+DerivedData/
+*.plist
+
+# Build artifacts
+*.o
+*.a
+*.lib
+*.exe
+*.dll
+*.so
+*.dylib
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Compiled assets
+*.uasset
+*.umap
+
+# Generated files
+*.generated.h
+*.generated.cpp
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Misc
+*.log
+*.tmp
+Thumbs.db
